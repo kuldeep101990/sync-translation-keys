@@ -1,6 +1,6 @@
 {
   "name": "sync-translation-keys",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Zero-dependency CLI to scan Angular/HTML templates and TypeScript files for missing nested i18n translation keys and sync them into JSON message files.",
   "main": "src/index.js",
   "bin": {
