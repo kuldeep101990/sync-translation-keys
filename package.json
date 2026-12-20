@@ -1,0 +1,42 @@
+{
+  "name": "sync-translation-keys",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to scan Angular/HTML templates and TypeScript files for missing nested i18n translation keys and sync them into JSON message files.",
+  "main": "src/index.js",
+  "bin": {
+    "sync-translation-keys": "bin/sync-translation-keys.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "dry-run": "node bin/sync-translation-keys.js --help"
+  },
+  "keywords": [
+    "i18n",
+    "translation",
+    "angular",
+    "ngx-translate",
+    "json",
+    "cli",
+    "sync",
+    "localization"
+  ],
+  "license": "MIT",
+  "author": "ideepkaushik",
+  "homepage": "https://github.com/kuldeep101990/sync-translation-keys#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kuldeep101990/sync-translation-keys.git"
+  },
+  "bugs": {
+    "url": "https://github.com/kuldeep101990/sync-translation-keys/issues"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
